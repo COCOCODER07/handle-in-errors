@@ -1,0 +1,27 @@
+<html>
+
+<head>
+    <title>JS IN DETAIL</title>
+</head>
+
+<body>
+    <h1>JS IN DETAIL</h1>
+    <script>
+        var x = 89;
+        var a = 7;
+        document.write("string method " + String(x) + String(a));
+        document.write("<br>");
+        //arrow
+        add = (x, a) => x + a;
+        document.write("addition of 2 numbers is " + add(5, 6))
+        document.write("<br>");
+        //error handling
+        try {
+            addalert("Welcome Guest");
+        }
+        catch (err) {
+            document.write(err.messege);
+        }
+    </script>
+</body>
+</html>
